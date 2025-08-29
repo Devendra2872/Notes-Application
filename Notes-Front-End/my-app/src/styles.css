@@ -1,0 +1,15 @@
+*{box-sizing:border-box;font-family:system-ui,Segoe UI,Roboto}
+body{margin:0;background:#fafafa;color:#222}
+.container{max-width:900px;margin:0 auto;padding:20px}
+header{display:flex;align-items:center;justify-content:space-between;marginbottom:10px}
+button{padding:8px 12px;border:1px solid #ddd;border-radius:
+8px;background:white;cursor:pointer}
+button+button{margin-left:8px}
+.card{background:white;border:1px solid #eee;border-radius:12px;padding:
+12px;margin:10px 0;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+input,textarea{width:100%;padding:8px;margin:6px 0;border:1px solid
+#ddd;border-radius:8px}
+.list{list-style:none;padding:0}
+.row{display:flex;align-items:center;justify-content:space-between}
+.error{color:#b00020;margin:6px 0}
+.ok{color:#0a7f2e;margin:6px 0}
